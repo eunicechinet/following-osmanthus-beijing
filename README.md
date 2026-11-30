@@ -5,6 +5,7 @@
 ### [Read the story →](https://eunicechinet.github.io/following-osmanthus-beijing/)
 
 By **Eunice Chin**
+
 Written for CS2063 Short Overseas Journalism Practicum, NTU Wee Kim Wee School of Communication and Information (WKWSCI)
 
 ---
